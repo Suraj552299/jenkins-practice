@@ -17,6 +17,7 @@ public class HomePageLinksSteps {
     public void each_link_should_be_displayed_and_clickable() {
         for (WebElement link : homePage.allLinks) {
             assert link.isDisplayed() && link.isEnabled();
+
         }
     }
 }
